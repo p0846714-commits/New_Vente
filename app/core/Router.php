@@ -2,18 +2,12 @@
 
 
 $routes =[
+
     '/'=>[
         'controller'=>'gestionController',
         'action'=>'affiche'
 
     ],
-
-     '/'=>[
-        'controller'=>'gestionController',
-        'action'=>'affiche'
-
-    ]
-    
 
 ];
 

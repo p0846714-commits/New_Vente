@@ -11,8 +11,8 @@ function affiche(){
     $datass =essai2();
 //    var_dump($datass);
 //       die;
-//     $datasss = essai3();
-//    var_dump($datass);
+    $datasss = essai3();
+//    var_dump($datasss);
 //       die;
 require_once dirname(__DIR__)."/view/gestionView.php";
 

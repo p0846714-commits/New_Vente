@@ -65,19 +65,18 @@ GROUP BY
 
 
 
+    
+
 function essai3():array{
 $pdo = connexionDB();
-$sql ="SELECT
-    a.id,
-    a.nom,
-    a.stock,
-    a.stock_minimum,
-    f.nom AS fournisseur
-FROM article a
-JOIN fournisseur f ON f.id = a.fournisseur_id
-WHERE a.stock <= a.stock_minimum
-ORDER BY a.stock ASC";
-
+$sql="SELECT
+    libelle,
+    CASE 
+        WHEN qteStock >= 1  THEN 'ALERTE' 
+        ELSE  'RUPTURE STOCK'
+    END AS qteStock
+    FROM article
+    WHERE qteStock >= 5";
 
 
     $f=query( $pdo, $sql,false);
@@ -86,6 +85,8 @@ ORDER BY a.stock ASC";
     // var_dump($f);
     // die;
 }
+
+
 
 
 
